@@ -1,0 +1,40 @@
+# Financial Fraud Detection System
+# Production Dependencies
+
+# Core ML Libraries
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+xgboost>=1.5.0
+tensorflow>=2.8.0
+shap>=0.40.0
+lime>=0.2.0
+joblib>=1.1.0
+
+# API Framework
+fastapi>=0.75.0
+uvicorn[standard]>=0.17.0
+pydantic>=1.9.0
+python-multipart>=0.0.5
+
+# Database (used by data_loader.py)
+sqlalchemy>=1.4.0
+
+# Streaming (used by kafka_consumer.py)
+kafka-python>=2.0.0
+
+# Monitoring & Observability
+prometheus-client>=0.13.0
+
+# Security (JWT auth in API)
+python-jose[cryptography]>=3.3.0
+
+# Visualization (used by model_monitoring.py)
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# HTTP (used by monitoring webhook alerts)
+requests>=2.27.0
+
+# Drift detection (used by model_monitoring.py)
+scipy>=1.7.0
