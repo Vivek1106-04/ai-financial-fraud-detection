@@ -5,7 +5,7 @@ This module implements the REST API for the fraud detection system,
 providing endpoints for transaction analysis, model monitoring,
 and system health checks.
 
-Author: Gabriel Demetrios Lafis
+Author: Gangavarapu Vivek
 Date: June 2025
 """
 

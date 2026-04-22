@@ -162,7 +162,7 @@ flowchart LR
 
 ```bash
 # Clone repository
-git clone https://github.com/galafis/ai-financial-fraud-detection.git
+git clone https://github.com/Vivek1106-04/ai-financial-fraud-detection.git
 cd ai-financial-fraud-detection
 
 # Start stack (Kafka + Zookeeper + API)
@@ -439,3 +439,4 @@ MIT License - See LICENSE file for details
 - [XGBoost Documentation](https://xgboost.readthedocs.io/)
 - [Kafka Python](https://kafka-python.readthedocs.io/)
 - [SHAP Explainability](https://shap.readthedocs.io/)
+- [GitHub Repository](https://github.com/Vivek1106-04/ai-financial-fraud-detection)
